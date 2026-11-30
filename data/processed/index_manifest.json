@@ -1,0 +1,26 @@
+{
+  "hnsw_sync_threshold": 100000,
+  "schema_version": 1,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "max_total_tokens": 120,
+  "overlap": 24,
+  "normalized_embeddings": true,
+  "distance": "cosine",
+  "dimension": 384,
+  "catalog_sha256": "fb94f3d96a8e72ec21bad78dfbcdfbd94ddad4d33ca934e3e2a30a76b2fdb9bd",
+  "collection": "cineguru-56d4da7eebe7ebea1f9c",
+  "indexed_at": "2026-11-27T22:07:41.638746+00:00",
+  "catalog_records": 500,
+  "indexed_movies": 500,
+  "chunks": 4346,
+  "languages": {
+    "es": 2630,
+    "en": 1716
+  },
+  "sources": {
+    "Wikipedia": 4332,
+    "CMU Movie Summary Corpus": 14
+  },
+  "max_observed_tokens": 120,
+  "seconds": 416.69
+}

@@ -1,0 +1,47 @@
+{
+  "config": {
+    "ragas": "0.2.15",
+    "juez": "qwen3.5:4b",
+    "embeddings_evaluacion": "bge-m3",
+    "captura": {
+      "catalog_sha256": "fb94f3d96a8e72ec21bad78dfbcdfbd94ddad4d33ca934e3e2a30a76b2fdb9bd",
+      "chunks": 4346,
+      "peliculas": 500,
+      "modelo_generativo": "qwen3.5:4b",
+      "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "spoilers": false,
+      "umbral": 0.65
+    }
+  },
+  "casos_ragas_capturados": 15,
+  "sinopsis_generadas": 15,
+  "metricas": {
+    "faithfulness": {
+      "media": 0.7960317460317461,
+      "validas": 15,
+      "total": 15
+    },
+    "answer_relevancy": {
+      "media": 0.5464307484285537,
+      "validas": 15,
+      "total": 15
+    },
+    "context_precision": {
+      "media": 0.9314814814191358,
+      "validas": 15,
+      "total": 15
+    },
+    "context_recall": {
+      "media": 1.0,
+      "validas": 14,
+      "total": 15
+    }
+  },
+  "pruebas_funcionales_automaticas": {
+    "cumplen": 13,
+    "total": 13
+  },
+  "revision_manual_pendiente": 2,
+  "latencia_mediana_s": 1.261,
+  "casos_con_error": 0
+}

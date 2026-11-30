@@ -1,0 +1,274 @@
+{
+  "R01": {
+    "faithfulness": {
+      "valor": null,
+      "estado": "error",
+      "error": "OutputParserException: Failed to parse StringIO from completion [{\"statement\": \"Joseph Cooper es un ingeniero que se convirti\\u00f3 en granjero.\", \"reason\": \"El contexto describe a Joseph Cooper expl\\u00edcitamente como 'un ingeniero y expiloto de la NASA convertido en granjero'.\", \"verdict\": 1}, {\"statement\": \"Joseph Cooper descubre coordenadas binarias en la habitaci\\u00f3n de su hija Murph.\", \"reason\": \"El texto menciona que extra\\u00f1os patrones de polvo aparecen en la habitaci\\u00f3n de Murph y que Cooper ayuda a analizarlos, descubriendo que es c\\u00f3digo binario con un mensaje. Aunque el texto no especifica expl\\u00edcitamente que Murph sea su hija (solo dice 'sus hijos Tom y Murph'), en el contexto narrativo de la pel\\u00edcula de referencia y por la relaci\\u00f3n de parentela impl\\u00edcita ('su suegro Donald', 'recibe de su padre'), se puede inferir que Murph es su hija. La descripci\\u00f3n del descubrimiento de coordenadas binarias es directa.\", \"verdict\": 1}, {\"statement\": \"Joseph Cooper se une a una misi\\u00f3n espacial para explorar mundos habitables.\", \"reason\": \"El contexto indica que Brand recluta a Cooper para pilotar la nave Endurance junto a otros cient\\u00edficos y robots, con el objetivo de 'evaluar esos planetas' (mundos habitables) tras cruzar un agujero de gusano. Esto implica su participaci\\u00f3n en una misi\\u00f3n espacial.\", \"verdict\": 1}, {\"statement\": \"La tripulaci\\u00f3n viaja hacia un agujero negro supermasivo.\", \"reason\": \"El texto afirma expl\\u00edcitamente: 'Tras cruzar el agujero de gusano, la tripulaci\\u00f3n viaja hasta las inmediaciones de Gargant\\u00faa, un agujero negro supermasivo'.\", \"verdict\": 1}, {\"statement\": \"En la Tierra, hay dos planes de supervivencia humana que se debaten.\", \"reason\": \"El contexto menciona que en la Tierra se trabaja en el \\u00ab Plan A \\u00bb y que el \\u00ab Plan B \\u00bb contempla colonizar otro mundo. Esto confirma la existencia de dos planes de supervivencia siendo considerados.\", \"verdict\": 1}]. Got: 1 validation error for StringIO\n  Input should be a valid dictionary or instance of StringIO [type=model_type, input_value=[{'statement': 'Joseph Co...erados.', 'verdict': 1}], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE "
+    },
+    "answer_relevancy": {
+      "valor": 0.3625796864132149,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R02": {
+    "faithfulness": {
+      "valor": 0.75,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.378233427729874,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.8055555555287036,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R03": {
+    "faithfulness": {
+      "valor": 0.75,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.8460702820864879,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R04": {
+    "faithfulness": {
+      "valor": 0.6,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.5981484657356476,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.8333333332916666,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R05": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.38181349646769364,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R06": {
+    "faithfulness": {
+      "valor": 0.75,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.6299045347818968,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.49999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R07": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.5428354979328457,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.999999999975,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R08": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.5751543205599553,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R09": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.3867872466943289,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.8333333332916666,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": null,
+      "estado": "error",
+      "error": "RagasOutputParserException: The output parser failed to parse the output including retries."
+    }
+  },
+  "R10": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.465061581975409,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R11": {
+    "faithfulness": {
+      "valor": 0.3333333333333333,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.5517045944999618,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R12": {
+    "faithfulness": {
+      "valor": 0.7142857142857143,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.36212669019242805,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R13": {
+    "faithfulness": {
+      "valor": 0.7142857142857143,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.3354791404104481,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R14": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.6958554174725832,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R15": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.4090652990834133,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  }
+}

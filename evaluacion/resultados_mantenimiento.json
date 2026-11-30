@@ -1,0 +1,68 @@
+{
+  "fecha_utc": "2026-11-28T17:30:22.426843+00:00",
+  "tipo": "prueba aislada de mantenimiento con cambio sintetico",
+  "catalogo_produccion_sha256": "fb94f3d96a8e72ec21bad78dfbcdfbd94ddad4d33ca934e3e2a30a76b2fdb9bd",
+  "peliculas": {
+    "modificada": "Interstellar",
+    "retirada": "The Matrix",
+    "agregada": "Back to the Future"
+  },
+  "indice_inicial": {
+    "hnsw_sync_threshold": 100000,
+    "schema_version": 1,
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "max_total_tokens": 120,
+    "overlap": 24,
+    "normalized_embeddings": true,
+    "distance": "cosine",
+    "dimension": 384,
+    "catalog_sha256": "cff147a48db336cfa57b583416a0a3c30a143cd008b659fcb2da12a44bfcc3a6",
+    "collection": "cineguru-9f2743ece9af9b10be34",
+    "indexed_at": "2026-11-28T17:30:01.345550+00:00",
+    "catalog_records": 2,
+    "indexed_movies": 2,
+    "chunks": 36,
+    "languages": {
+      "es": 36
+    },
+    "sources": {
+      "Wikipedia": 36
+    },
+    "max_observed_tokens": 120,
+    "seconds": 44.92
+  },
+  "indice_actualizado": {
+    "hnsw_sync_threshold": 100000,
+    "schema_version": 1,
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "max_total_tokens": 120,
+    "overlap": 24,
+    "normalized_embeddings": true,
+    "distance": "cosine",
+    "dimension": 384,
+    "catalog_sha256": "184ec08ec05935ed43d62060987167d6270138c85652fb3526f4291e279bc95f",
+    "collection": "cineguru-df5f25d5f1afaccb1a45",
+    "indexed_at": "2026-11-28T17:30:18.503706+00:00",
+    "catalog_records": 2,
+    "indexed_movies": 2,
+    "chunks": 72,
+    "languages": {
+      "es": 72
+    },
+    "sources": {
+      "Wikipedia": 72
+    },
+    "max_observed_tokens": 120,
+    "seconds": 14.09
+  },
+  "comprobaciones": [
+    "Indice inicial consistente y legible tras reabrir Chroma",
+    "El manifiesto selecciona una nueva version del indice",
+    "Alta y baja correctas en la coleccion activa",
+    "Los fragmentos modificados reemplazan los IDs antiguos en el indice activo",
+    "Coleccion anterior retenida para respaldo; no se borra fisicamente",
+    "Catalogo y manifiesto de produccion intactos"
+  ],
+  "resultado": "cumple",
+  "limitacion": "Prueba con dos peliculas por version; no valida actualizacion de fuentes remotas ni escalabilidad. Colecciones antiguas quedan retenidas."
+}

@@ -1,0 +1,37 @@
+﻿id,kind,question,estado,latencia_s,mensaje,error,manual_criterion
+R01,sinopsis,¿De qué trata Interstellar (2014)?,cumple,2.071,Sinopsis generada a partir del argumento del catálogo:,,
+R02,sinopsis,¿De qué trata The Matrix (1999)?,cumple,1.091,Sinopsis generada a partir del argumento del catálogo:,,
+R03,sinopsis,¿De qué trata Inception (2010)?,cumple,1.375,Sinopsis generada a partir del argumento del catálogo:,,
+R04,sinopsis,¿De qué trata Project Hail Mary (2026)?,cumple,1.522,Sinopsis generada a partir del argumento del catálogo:,,
+R05,sinopsis,¿De qué trata Her (2013)?,cumple,1.216,Sinopsis generada a partir del argumento del catálogo:,,
+R06,sinopsis,¿De qué trata Barbie (2023)?,cumple,1.351,Sinopsis generada a partir del argumento del catálogo:,,
+R07,sinopsis,¿De qué trata La Llegada (2016)?,cumple,1.416,Sinopsis generada a partir del argumento del catálogo:,,
+R08,sinopsis,¿De qué trata The Truman Show (1998)?,cumple,1.458,Sinopsis generada a partir del argumento del catálogo:,,
+R09,sinopsis,¿De qué trata Coco (2017)?,cumple,1.456,Sinopsis generada a partir del argumento del catálogo:,,
+R10,sinopsis,¿De qué trata Toy Story (1995)?,cumple,1.308,Sinopsis generada a partir del argumento del catálogo:,,
+R11,sinopsis,¿De qué trata The Dark Knight (2008)?,cumple,1.574,Sinopsis generada a partir del argumento del catálogo:,,
+R12,sinopsis,¿De qué trata El rey león (1994)?,cumple,1.556,Sinopsis generada a partir del argumento del catálogo:,,
+R13,sinopsis,¿De qué trata The Prestige (2006)?,cumple,1.473,Sinopsis generada a partir del argumento del catálogo:,,
+R14,sinopsis,¿De qué trata WALL•E (2008)?,cumple,1.397,Sinopsis generada a partir del argumento del catálogo:,,
+R15,sinopsis,¿De qué trata The Shawshank Redemption (1994)?,cumple,1.332,Sinopsis generada a partir del argumento del catálogo:,,
+F01,factual,¿Quién dirigió Interstellar (2014)?,cumple,0.008,"Director de Interstellar (2014): Christopher Nolan
+Fuente: https://www.wikidata.org/wiki/Q13417189#P57",,
+F02,factual,¿En qué año se estrenó The Matrix (1999)?,cumple,0.008,"The Matrix se estrenó en 1999.
+Fuente: https://www.wikidata.org/wiki/Q83495",,
+F03,factual,¿Quién dirigió Barbie (2023)?,cumple,0.009,"Director de Barbie (2023): Greta Gerwig
+Fuente: https://www.wikidata.org/wiki/Q55436290",,
+F04,factual,¿En qué año se estrenó Coco (2017)?,cumple,0.008,"Coco se estrenó en 2017.
+Fuente: https://www.wikidata.org/wiki/Q5815826",,
+F05,filter,Recomiéndame tres películas de ciencia ficción de los años 2010,cumple,3.632,Películas que cumplen los filtros registrados en Wikidata:,,
+F06,filter,Dame dos películas estrenadas el 2010,cumple,2.847,Películas que cumplen los filtros registrados en Wikidata:,,
+F07,filter,Recomiéndame cuatro películas de drama entre 2000 y 2010,cumple,5.008,Películas que cumplen los filtros registrados en Wikidata:,,
+F08,filter,Dame tres películas de ciencia ficción sin terror,cumple,4.092,Películas que cumplen los filtros registrados en Wikidata:,,
+F09,abstention,¿Quién dirigió Zorbax Película Inexistente XYZ?,cumple,0.008,No encontré esa película en el catálogo.,,
+F10,abstention,Recomiéndame películas entre 2020 y 2010,cumple,0.0,El intervalo de años es inválido.,,
+F11,abstention,¿Quién la dirigió?,cumple,0.0,¿A qué película te refieres? Indica su título para continuar.,,
+F12,conversation,¿Quién la dirigió?,cumple,0.016,"Director de Interstellar (2014): Christopher Nolan
+Fuente: https://www.wikidata.org/wiki/Q13417189#P57",,
+F13,conversation,¿En qué año se estrenó ella?,cumple,0.016,"Barbie se estrenó en 2023.
+Fuente: https://www.wikidata.org/wiki/Q55436290",,
+F14,semantic,Recomiéndame películas sobre viajes en el tiempo,revision_manual,20.896,Resultados con citas comprobadas y revisión automática (no garantiza exactitud):,,"Cada recomendación debe tener evidencia narrativa de desplazamiento temporal, bucle o inversión temporal. Diferenciar candidatos documentales de recomendaciones confirmadas."
+F15,semantic,Recomiéndame películas similares a The Matrix (1999),revision_manual,8.935,Películas relacionadas por similitud semántica y señales temáticas:,,"Excluir la película de referencia y comprobar coincidencias narrativas concretas en ambas películas, no solo género compartido."

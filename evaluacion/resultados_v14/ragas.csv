@@ -1,0 +1,16 @@
+﻿id,question,faithfulness,answer_relevancy,context_precision,context_recall,faithfulness_estado,answer_relevancy_estado,context_precision_estado,context_recall_estado
+R01,¿De qué trata Interstellar (2014)?,,0.3625796864132149,0.9999999999,1.0,error,ok,ok,ok
+R02,¿De qué trata The Matrix (1999)?,0.75,0.378233427729874,0.8055555555287036,1.0,ok,ok,ok,ok
+R03,¿De qué trata Inception (2010)?,0.75,0.8460702820864879,0.9999999999,1.0,ok,ok,ok,ok
+R04,¿De qué trata Project Hail Mary (2026)?,0.6,0.5981484657356476,0.8333333332916666,1.0,ok,ok,ok,ok
+R05,¿De qué trata Her (2013)?,1.0,0.38181349646769364,0.99999999995,1.0,ok,ok,ok,ok
+R06,¿De qué trata Barbie (2023)?,0.75,0.6299045347818968,0.49999999995,1.0,ok,ok,ok,ok
+R07,¿De qué trata La Llegada (2016)?,1.0,0.5428354979328457,0.999999999975,1.0,ok,ok,ok,ok
+R08,¿De qué trata The Truman Show (1998)?,1.0,0.5751543205599553,0.99999999995,1.0,ok,ok,ok,ok
+R09,¿De qué trata Coco (2017)?,1.0,0.3867872466943289,0.8333333332916666,,ok,ok,ok,error
+R10,¿De qué trata Toy Story (1995)?,1.0,0.465061581975409,0.99999999995,1.0,ok,ok,ok,ok
+R11,¿De qué trata The Dark Knight (2008)?,0.3333333333333333,0.5517045944999618,0.99999999995,1.0,ok,ok,ok,ok
+R12,¿De qué trata El rey león (1994)?,0.7142857142857143,0.36212669019242805,0.9999999999,1.0,ok,ok,ok,ok
+R13,¿De qué trata The Prestige (2006)?,0.7142857142857143,0.3354791404104481,0.9999999999,1.0,ok,ok,ok,ok
+R14,¿De qué trata WALL•E (2008)?,1.0,0.6958554174725832,0.99999999995,1.0,ok,ok,ok,ok
+R15,¿De qué trata The Shawshank Redemption (1994)?,1.0,0.4090652990834133,0.9999999999,1.0,ok,ok,ok,ok

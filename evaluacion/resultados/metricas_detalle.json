@@ -1,0 +1,273 @@
+{
+  "R01": {
+    "faithfulness": {
+      "valor": 0.5,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.0,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R02": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.7984436373113782,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.8055555555287036,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R03": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.862119326209252,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R04": {
+    "faithfulness": {
+      "valor": 0.5,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.4257935846853187,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.8333333332916666,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R05": {
+    "faithfulness": {
+      "valor": 0.8,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.36745995147603144,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R06": {
+    "faithfulness": {
+      "valor": 0.75,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.6433983116560273,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.49999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R07": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.5657277706159688,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.999999999975,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R08": {
+    "faithfulness": {
+      "valor": 0.8333333333333334,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.6363135404061798,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R09": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.3184400378710593,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.8333333332916666,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": null,
+      "estado": "error",
+      "error": "RagasOutputParserException: The output parser failed to parse the output including retries."
+    }
+  },
+  "R10": {
+    "faithfulness": {
+      "valor": 0.5,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.5773804487133419,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R11": {
+    "faithfulness": {
+      "valor": 0.6,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.456461346098513,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R12": {
+    "faithfulness": {
+      "valor": 1.0,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.6890357183064183,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R13": {
+    "faithfulness": {
+      "valor": 0.8,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.38576688117163993,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R14": {
+    "faithfulness": {
+      "valor": 0.8571428571428571,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.6694671992719519,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.99999999995,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  },
+  "R15": {
+    "faithfulness": {
+      "valor": 0.8,
+      "estado": "ok"
+    },
+    "answer_relevancy": {
+      "valor": 0.8006534726352247,
+      "estado": "ok"
+    },
+    "context_precision": {
+      "valor": 0.9999999999,
+      "estado": "ok"
+    },
+    "context_recall": {
+      "valor": 1.0,
+      "estado": "ok"
+    }
+  }
+}

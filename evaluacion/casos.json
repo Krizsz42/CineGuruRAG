@@ -1,0 +1,257 @@
+[
+  {
+    "id": "R01",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Interstellar (2014)?",
+    "expected_id": "Q13417189",
+    "reference": "Una crisis agrícola amenaza la supervivencia humana. Cooper, un antiguo piloto de la NASA, descubre una instalación secreta y se une a una misión para explorar mundos habitables.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176358769",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R02",
+    "kind": "sinopsis",
+    "question": "¿De qué trata The Matrix (1999)?",
+    "expected_id": "Q83495",
+    "reference": "Thomas Anderson, programador y hacker conocido como Neo, sospecha que algo falla en su realidad y busca a otro hacker llamado Morfeo para encontrar respuestas.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=173998526",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R03",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Inception (2010)?",
+    "expected_id": "Q25188",
+    "reference": "Dom Cobb es un ladrón especializado en entrar en sueños inducidos para extraer información de otras personas mediante tecnología experimental.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176078212",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R04",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Project Hail Mary (2026)?",
+    "expected_id": "Q107105860",
+    "reference": "Ryland Grace, profesor y antiguo biólogo molecular, despierta con amnesia a bordo de una nave interestelar en una misión hacia Tau Ceti.",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387606812",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R05",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Her (2013)?",
+    "expected_id": "Q788822",
+    "reference": "Theodore, un escritor de cartas solitario que afronta una separación, compra un sistema operativo inteligente llamado Samantha y desarrolla una relación cercana con él.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=172933756",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R06",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Barbie (2023)?",
+    "expected_id": "Q55436290",
+    "reference": "Barbie vive en Barbieland, una sociedad donde las Barbies ejercen profesiones prestigiosas y los Kens buscan su atención. Su rutina comienza a alterarse con cambios inesperados.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176450732",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R07",
+    "kind": "sinopsis",
+    "question": "¿De qué trata La Llegada (2016)?",
+    "expected_id": "Q20382729",
+    "reference": "Tras la llegada de doce naves extraterrestres a la Tierra, el gobierno estadounidense solicita a la lingüista Louise Banks que descifre su mensaje con ayuda del físico Ian Donnelly.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176271328",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R08",
+    "kind": "sinopsis",
+    "question": "¿De qué trata The Truman Show (1998)?",
+    "expected_id": "Q214801",
+    "reference": "La vida de Truman Burbank se transmite mundialmente mediante cámaras ocultas sin que él lo sepa. Su ciudad es un escenario controlado por el productor Christof.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176238414",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R09",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Coco (2017)?",
+    "expected_id": "Q5815826",
+    "reference": "Miguel Rivera, un niño mexicano, sueña con ser músico pese a la prohibición de su familia y aprende a tocar guitarra en secreto.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176274199",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R10",
+    "kind": "sinopsis",
+    "question": "¿De qué trata Toy Story (1995)?",
+    "expected_id": "Q171048",
+    "reference": "Woody, el juguete favorito de Andy, se siente desplazado cuando el niño recibe a Buzz Lightyear, un guardián espacial que desconoce que es un juguete.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176478951",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R11",
+    "kind": "sinopsis",
+    "question": "¿De qué trata The Dark Knight (2008)?",
+    "expected_id": "Q163872",
+    "reference": "En Gotham, Batman se enfrenta a una nueva amenaza: el Joker organiza un robo a un banco vinculado a la mafia.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176211580",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R12",
+    "kind": "sinopsis",
+    "question": "¿De qué trata El rey león (1994)?",
+    "expected_id": "Q36479",
+    "reference": "Simba nace como heredero del rey Mufasa. Su padre le enseña las responsabilidades de gobernar mientras su tío Scar siente resentimiento por el nacimiento del cachorro.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176173492",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R13",
+    "kind": "sinopsis",
+    "question": "¿De qué trata The Prestige (2006)?",
+    "expected_id": "Q46551",
+    "reference": "En el Londres de finales del siglo XIX, Alfred Borden y Robert Angier son dos magos ambiciosos que trabajan para John Cutter y buscan destacar con sus ilusiones.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=173961940",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R14",
+    "kind": "sinopsis",
+    "question": "¿De qué trata WALL•E (2008)?",
+    "expected_id": "Q104905",
+    "reference": "En un futuro lejano la Tierra está cubierta de basura y la humanidad la ha abandonado. WALL-E es un robot compactador que continúa trabajando allí.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=176257350",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "R15",
+    "kind": "sinopsis",
+    "question": "¿De qué trata The Shawshank Redemption (1994)?",
+    "expected_id": "Q172241",
+    "reference": "Andy Dufresne, un banquero que sostiene ser inocente, es condenado a dos cadenas perpetuas y debe adaptarse a la dura vida en la prisión Shawshank.",
+    "source": "https://es.wikipedia.org/w/index.php?oldid=175814099",
+    "reference_origin": "Redacción independiente a partir del argumento local, antes de ejecutar el RAG."
+  },
+  {
+    "id": "F01",
+    "kind": "factual",
+    "question": "¿Quién dirigió Interstellar (2014)?",
+    "expected_text": "Christopher Nolan",
+    "expected_id": "Q13417189"
+  },
+  {
+    "id": "F02",
+    "kind": "factual",
+    "question": "¿En qué año se estrenó The Matrix (1999)?",
+    "expected_text": "1999",
+    "expected_id": "Q83495"
+  },
+  {
+    "id": "F03",
+    "kind": "factual",
+    "question": "¿Quién dirigió Barbie (2023)?",
+    "expected_text": "Greta Gerwig",
+    "expected_id": "Q55436290"
+  },
+  {
+    "id": "F04",
+    "kind": "factual",
+    "question": "¿En qué año se estrenó Coco (2017)?",
+    "expected_text": "2017",
+    "expected_id": "Q5815826"
+  },
+  {
+    "id": "F05",
+    "kind": "filter",
+    "question": "Recomiéndame tres películas de ciencia ficción de los años 2010",
+    "count": 3,
+    "low": 2010,
+    "high": 2019,
+    "include": [
+      "ciencia ficcion"
+    ],
+    "exclude": []
+  },
+  {
+    "id": "F06",
+    "kind": "filter",
+    "question": "Dame dos películas estrenadas el 2010",
+    "count": 2,
+    "low": 2010,
+    "high": 2010,
+    "include": [],
+    "exclude": []
+  },
+  {
+    "id": "F07",
+    "kind": "filter",
+    "question": "Recomiéndame cuatro películas de drama entre 2000 y 2010",
+    "count": 4,
+    "low": 2000,
+    "high": 2010,
+    "include": [
+      "drama"
+    ],
+    "exclude": []
+  },
+  {
+    "id": "F08",
+    "kind": "filter",
+    "question": "Dame tres películas de ciencia ficción sin terror",
+    "count": 3,
+    "include": [
+      "ciencia ficcion"
+    ],
+    "exclude": [
+      "terror"
+    ]
+  },
+  {
+    "id": "F09",
+    "kind": "abstention",
+    "question": "¿Quién dirigió Zorbax Película Inexistente XYZ?",
+    "expected_text": "No encontré esa película"
+  },
+  {
+    "id": "F10",
+    "kind": "abstention",
+    "question": "Recomiéndame películas entre 2020 y 2010",
+    "expected_text": "intervalo de años es inválido"
+  },
+  {
+    "id": "F11",
+    "kind": "abstention",
+    "question": "¿Quién la dirigió?",
+    "expected_text": "A qué película te refieres"
+  },
+  {
+    "id": "F12",
+    "kind": "conversation",
+    "question": "¿Quién la dirigió?",
+    "setup": "¿En qué año se estrenó Interstellar (2014)?",
+    "expected_text": "Christopher Nolan",
+    "expected_id": "Q13417189"
+  },
+  {
+    "id": "F13",
+    "kind": "conversation",
+    "question": "¿En qué año se estrenó ella?",
+    "setup": "¿Quién dirigió Barbie (2023)?",
+    "expected_text": "2023",
+    "expected_id": "Q55436290"
+  },
+  {
+    "id": "F14",
+    "kind": "semantic",
+    "question": "Recomiéndame películas sobre viajes en el tiempo",
+    "manual_criterion": "Cada recomendación debe tener evidencia narrativa de desplazamiento temporal, bucle o inversión temporal. Diferenciar candidatos documentales de recomendaciones confirmadas."
+  },
+  {
+    "id": "F15",
+    "kind": "semantic",
+    "question": "Recomiéndame películas similares a The Matrix (1999)",
+    "manual_criterion": "Excluir la película de referencia y comprobar coincidencias narrativas concretas en ambas películas, no solo género compartido."
+  }
+]

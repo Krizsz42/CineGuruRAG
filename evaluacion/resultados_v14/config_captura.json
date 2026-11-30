@@ -1,0 +1,9 @@
+{
+  "catalog_sha256": "fb94f3d96a8e72ec21bad78dfbcdfbd94ddad4d33ca934e3e2a30a76b2fdb9bd",
+  "chunks": 4346,
+  "peliculas": 500,
+  "modelo_generativo": "qwen3.5:4b",
+  "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "spoilers": false,
+  "umbral": 0.65
+}
