@@ -30,14 +30,6 @@ La primera instalación puede tardar y descargar varios GB. No cerrar la ventana
 
 Cuando Streamlit inicie, abrir http://localhost:8501. Para detenerlo, presionar `Ctrl + C` en la ventana de la aplicación.
 
-## API Key de TMDB
-
-Esta copia preparada para el profesor incluye un archivo `.env` con la clave TMDB que el propietario proporcionó para esta entrega. El iniciador la carga automáticamente; no debería solicitarla de nuevo.
-
-**Importante:** compartir este ZIP únicamente directamente con el profesor. No subirlo a GitHub público, no publicarlo en foros ni reenviarlo a terceros, porque contiene una credencial. Si se necesita distribuir el proyecto a otras personas, generar una copia sin `.env` y configurar una clave individual en cada equipo.
-
-TMDB se utiliza para obtener recursos visuales; no es necesaria para las funciones centrales de consulta y recomendación.
-
 ## Qué incluye
 
 - `app.py`: interfaz Streamlit.
@@ -56,7 +48,7 @@ TMDB se utiliza para obtener recursos visuales; no es necesaria para las funcion
 - ¿De qué trata Interstellar (2014)?
 - ¿Quién dirigió Interstellar (2014)?
 - Recomiéndame tres películas de ciencia ficción de los años 2010.
-- Recomiéndame películas similares a The Matrix (1999).
+- Recomiéndame películas similares a Project Hail Mary.
 - Dame tres películas de ciencia ficción sin terror.
 
 ## Consideraciones
